@@ -21,6 +21,14 @@ This repository documents a proposed Hindi imagined-speech EEG research study, i
 | [Ethical considerations](hindi-imagined-speech-eeg/docs/ethical_considerations.md) | Privacy, consent and data governance |
 | [Complete technical README](hindi-imagined-speech-eeg/README.md) | Detailed study and repository information |
 
+## Participant Forms & Research Materials
+
+- [Participant form (Microsoft Forms)](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ZJH4ixGzykCilS4PXznRTkfNxxP-kLZMoHa9ZR33pdVUNzBDNU5RSFVTOVM1SkNXWkVWSVJUVE5FWi4u)
+- [Participant information sheet](hindi-imagined-speech-eeg/participant_information_sheet.md)
+- [Informed consent template](hindi-imagined-speech-eeg/informed_consent_form.md)
+
+Use the form only in accordance with the approved study procedures. Do not publish participant responses in this repository.
+
 ## Research workflow
 
 ```mermaid
