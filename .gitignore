@@ -1,0 +1,37 @@
+# Raw/processed participant EEG data and local acquisitions
+**/data/raw/**
+**/data/processed/**
+!**/data/raw/README.md
+!**/data/processed/README.md
+**/*.edf
+**/*.bdf
+**/*.fif
+**/*.vhdr
+**/*.vmrk
+**/*.eeg
+**/*.xdf
+**/*.set
+**/*.fdt
+
+# Session outputs: protect coded participant/trial logs pending approval
+**/metadata/*_trials.csv
+**/metadata/*_events.csv
+**/metadata/*_trials.tsv
+**/metadata/*_events.tsv
+**/consent_signed/**
+**/participant_identifiers/**
+**/private_data/**
+
+# Python/editor files
+**/__pycache__/
+**/*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
