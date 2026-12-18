@@ -13,6 +13,7 @@ This repository documents a proposed Hindi imagined-speech EEG research study, i
 | [Research protocol](hindi-imagined-speech-eeg/docs/experimental_protocol.md) | Study design, current task specification, recording plan |
 | [Project status](hindi-imagined-speech-eeg/docs/research_status.md) | Work items and pending approvals; may require updating |
 | [Experiment prototype](hindi-imagined-speech-eeg/code/hindi_imagined_speech_application.py) | Local PsychoPy demonstration; *not* a hardware-connected acquisition script |
+| [CAM-Net-inspired experiment](hindi-imagined-speech-eeg/code/experiments/camnet_inspired_hindi_psychopy.py) | Independent three-word PsychoPy adaptation with LSL markers and CSV event logs |
 | [Event marker specification](hindi-imagined-speech-eeg/docs/event_marker_protocol.md) | Planned synchronization and event definitions |
 | [Vocabulary](hindi-imagined-speech-eeg/vocabulary/) | Candidate/core/extended stimulus tables |
 | [Participant materials](hindi-imagined-speech-eeg/participant_information_sheet.md) | Draft information, consent, recruitment, screening and instructions |
@@ -69,6 +70,8 @@ These steps show the **intended workflow**, not a claim that all stages are comp
     ├── LICENSE
     ├── code/
     │   ├── hindi_imagined_speech_application.py
+    │   ├── experiments/
+    │   │   └── camnet_inspired_hindi_psychopy.py
     │   ├── analysis/
     │   ├── preprocessing/
     │   └── quality_control/
@@ -88,6 +91,23 @@ These steps show the **intended workflow**, not a claim that all stages are comp
 ```
 
 The nested project directory is retained to avoid breaking existing links and relative paths. It can be flattened in a separate, tested change if desired.
+
+## CAM-Net-inspired experiment (separate adaptation)
+
+The [CAM-Net-inspired PsychoPy script](hindi-imagined-speech-eeg/code/experiments/camnet_inspired_hindi_psychopy.py) implements a visual-only Hindi adaptation of the CAM-Net paper's experimental paradigm; it is not the original authors' code or the current six-word protocol.
+
+- Three words, four randomized blocks of 15 trials (60 trials total).
+- Five preparation/imagery cycles per trial (300 imagery segments per completed session).
+- Flip-aligned LSL marker emission, trial and event CSV logs.
+- OpenBCI GUI must separately publish EEG via LSL; use LabRecorder to capture EEG and markers together.
+
+```bash
+cd hindi-imagined-speech-eeg
+python -m pip install psychopy pylsl
+python code/experiments/camnet_inspired_hindi_psychopy.py
+```
+
+Confirm protocol and hardware settings with the supervisor and validate timing and synchronization before participant recordings.
 
 ## Getting started with the prototype
 
